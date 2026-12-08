@@ -860,7 +860,7 @@ namespace CJT {
 		}
 		if (edgeCollectionList.empty())
 		{
-			throw std::exception("Edgelist can not be made");
+			throw std::runtime_error("Edgelist can not be made");
 		}
 
 		correctFaceDirection(edgeCollectionList, isHorizonal);
